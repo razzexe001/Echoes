@@ -1,0 +1,10 @@
+# Cloudflare Pages Build Configuration
+
+# Build command
+[build]
+command = "npm run build"
+destination = "dist"
+
+# Environment variables (set in Cloudflare Dashboard)
+[vars]
+NODE_VERSION = "20"
